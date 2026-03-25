@@ -21,7 +21,7 @@ alias install_ngrok='curl -s https://ngrok-agent.s3.amazonaws.com/ngrok.asc | \
         echo "deb https://ngrok-agent.s3.amazonaws.com buster main" | \
         sudo tee /etc/apt/sources.list.d/ngrok.list && \
         sudo apt update && sudo apt install -y ngrok; ngrok authtoken "$NGROK_AUTH_TOKEN"'
-alias expose_web='ngrok http --url=https://quizlet-ross-web.ngrok.app http://localhost:8080'
+alias expose_web='ngrok http --url=https://quizlet-yangli-web.ngrok.app http://localhost:8080'
 # Git shortcuts
 # requires .gitconfig to have:
 # recent-branches="for-each-ref --sort=-committerdate --count=10 --format='%(refname:short)' refs/heads/"
